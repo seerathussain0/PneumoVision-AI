@@ -1,0 +1,27 @@
+{
+    "project_name": "PneumoVision AI",
+    "model_name": "Custom CNN",
+    "model_type": "Deep Learning",
+    "model_file": "best_model.keras",
+    "image_size": 64,
+    "channels": 1,
+    "normalization": "divide_by_255",
+    "class_labels": {
+        "0": "NORMAL",
+        "1": "PNEUMONIA"
+    },
+    "decision_threshold": 0.5,
+    "score_type": "class_score",
+    "tensorflow_version": "2.21.0",
+    "sklearn_version": "1.9.1",
+    "test_metrics": {
+        "Accuracy": 0.7740384615384616,
+        "Precision": 0.7380497131931166,
+        "Recall": 0.9897435897435898,
+        "Specificity": 0.41452991452991456,
+        "F1-score": 0.8455640744797371,
+        "Balanced Accuracy": 0.7021367521367522,
+        "ROC-AUC": 0.935639929870699
+    },
+    "disclaimer": "For educational research only. Not for medical diagnosis."
+}

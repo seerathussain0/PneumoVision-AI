@@ -1,0 +1,33 @@
+
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+.virtual_documents/
+
+# Original dataset
+chest_xray/
+dataset/
+__MACOSX/
+
+# Backup files
+app_backup*.py
+app_before*.py
+
+# Virtual environments
+venv/
+.venv/
+
+# Sensitive configuration
+.env
+.streamlit/secrets.toml
+
+# Model artifacts pending publishing review
+models/*.keras
+models/*.joblib
+
+# Dataset-derived images
+outputs/gradcam/
