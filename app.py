@@ -130,9 +130,7 @@ def load_model(model_path, model_type):
 
 model_path = MODELS_DIR / metadata["model_file"]
 
-if not model_path.exists():
-    st.error("Saved model file not found.")
-    st.stop()
+model_available = model_path.is_file()
 
 
 
@@ -482,6 +480,12 @@ if page == "Dashboard":
 elif page == "Image Classification":
 
     st.title("Chest X-ray Classification")
+
+    if not model_available:
+        st.info(
+            "Live classification is currently unavailable."
+        )
+        st.stop()
 
     st.warning(
         "Use public project dataset samples only. "
