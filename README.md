@@ -158,7 +158,11 @@ investigation, group-based splitting, retraining,
 evaluation and Grad-CAM visualization.
 
 Notebook format and Python syntax have been validated.
-Full end-to-end reproduction has not been independently verified.
+Same-machine end-to-end execution verified: 109/109 code cells completed without errors, and 7/7 reported test metrics matched within 1e-8.
+
+[View the reproducibility report](REPRODUCIBILITY_REPORT.md)
+
+Independent external replication remains pending.
 
 ## Model Benchmarking
 
