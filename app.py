@@ -29,7 +29,7 @@ BASE_DIR = Path(__file__).resolve().parent
 
 MODELS_DIR = BASE_DIR / "models"
 OUTPUTS_DIR = BASE_DIR / "outputs"
-SAMPLE_DIR = BASE_DIR / "chest_xray" / "val"
+SAMPLE_DIR = BASE_DIR / "chest_xray" / "demo_review"
 
 
 # ==========================================
@@ -507,7 +507,7 @@ elif page == "Image Classification":
 
     source = st.radio(
         "Image source",
-        ["Select Dataset Sample", "Upload Dataset Sample"]
+        ["Select Dataset Sample"]
     )
 
     image = None
