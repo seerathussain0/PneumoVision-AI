@@ -1,4 +1,4 @@
-# PneumoVision AI
+﻿# PneumoVision AI
 
 ### End-to-End Computer Vision and Explainable AI Research
 
@@ -6,6 +6,19 @@ PneumoVision AI is an educational data science project
 that explores chest X-ray image classification using
 Machine Learning, Deep Learning, Transfer Learning,
 and Explainable AI.
+
+## Live Application
+
+[Launch PneumoVision AI](https://pneumovision-research.streamlit.app)
+
+- Interactive research dashboard
+- CNN classification on 16 fixed dataset samples
+- Grad-CAM visualization
+- Model performance analytics
+
+Personal medical image uploads are disabled.
+
+Educational research only. Not for medical diagnosis.
 
 ## Project Highlights
 
@@ -115,7 +128,7 @@ python -m streamlit run app.py
 ```
 
 The application requires the saved model and metadata.
-Model artifacts may not be included in this repository.
+The trained CNN and 16 demonstration samples are included.
 
 ## Research Limitations
 
@@ -144,3 +157,4 @@ used for diagnosis or treatment decisions.
 
 Grad-CAM visualizations represent relative model
 activation, not the location of a medical condition.
+
