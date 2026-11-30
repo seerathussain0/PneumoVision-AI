@@ -1,4 +1,4 @@
-﻿# PneumoVision AI
+# PneumoVision AI
 
 ### End-to-End Computer Vision and Explainable AI Research
 
@@ -147,6 +147,55 @@ The trained CNN and 16 demonstration samples are included.
 - Validation-based threshold optimization
 - Dataset bias investigation
 - Independent external evaluation
+
+## Research Notebook
+
+[View the complete research notebook](PneumoVision_AI_Portfolio_Final_Review.ipynb)
+
+The notebook documents exploratory data analysis,
+image preprocessing, model benchmarking, leakage
+investigation, group-based splitting, retraining,
+evaluation and Grad-CAM visualization.
+
+Notebook format and Python syntax have been validated.
+Full end-to-end reproduction has not been independently verified.
+
+## Model Benchmarking
+
+| Model | Validation Balanced Accuracy |
+|---|---:|
+| Custom CNN | 97.85% |
+| SVM | 95.66% |
+| MobileNetV2 | 94.71% |
+| Logistic Regression | 94.61% |
+| Random Forest | 92.33% |
+
+[Full model comparison](outputs/model_comparison.csv)
+
+[Final test results](outputs/final_test_results.csv)
+
+The selected CNN achieved 77.40% test accuracy,
+with a validation-to-test accuracy gap of approximately
+20.5 percentage points.
+
+## Repository Structure
+
+```text
+PneumoVision-AI/
+|-- app.py
+|-- gradcam_utils.py
+|-- PneumoVision_AI_Portfolio_Final_Review.ipynb
+|-- models/
+|-- outputs/
+|-- chest_xray/demo_review/
+|-- .streamlit/
+|-- requirements.txt
+|-- DATASET_ATTRIBUTION.md
+|-- README.md
+```
+
+Dataset attribution:
+[Original dataset and attribution](DATASET_ATTRIBUTION.md)
 
 ## Disclaimer
 
