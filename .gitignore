@@ -35,3 +35,10 @@ outputs/gradcam/
 .history/
 Run_Local_App.bat
 upload_test.png
+
+# Local notebook backups
+/Pneumonia_Detection.ipynb
+/Pneumonia_Detection_Research.ipynb
+/PneumoVision_AI_Portfolio.ipynb
+/PneumoVision_AI_Portfolio_Reviewed.ipynb
+
