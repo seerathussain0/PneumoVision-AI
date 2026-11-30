@@ -31,3 +31,7 @@ models/*.joblib
 
 # Dataset-derived images
 outputs/gradcam/
+
+.history/
+Run_Local_App.bat
+upload_test.png

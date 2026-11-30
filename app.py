@@ -505,9 +505,18 @@ elif page == "Image Classification":
         st.error("Public sample images not found.")
         st.stop()
 
+    import os
+
+    local_mode = os.getenv("PNEUMO_LOCAL_MODE") == "1"
+
+    options = ["Select Dataset Sample"]
+
+    if local_mode:
+        options.append("Upload Dataset Sample")
+
     source = st.radio(
         "Image source",
-        ["Select Dataset Sample"]
+        options
     )
 
     image = None
@@ -529,7 +538,7 @@ elif page == "Image Classification":
     else:
 
         uploaded = st.file_uploader(
-            "Upload a sample from chest_xray/val",
+            "Upload a sample from chest_xray/demo_review",
             type=["jpg", "jpeg", "png"]
         )
 
